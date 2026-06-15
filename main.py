@@ -44,6 +44,7 @@ def read_root():
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Vercel + FastAPI</title>
         <link rel="icon" type="image/x-icon" href="/favicon.ico">
+        <script defer src="https://cdn.vercel-insights.com/v1/script.debug.js"></script>
         <style>
             * {
                 margin: 0;

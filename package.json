@@ -1,9 +1,10 @@
 {
   "name": "fastapi-vercel-speedinsights",
   "version": "1.0.0",
-  "description": "FastAPI project with Vercel Speed Insights",
+  "description": "FastAPI project with Vercel Web Analytics and Speed Insights",
   "private": true,
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.0.0"
   }
 }

@@ -301,7 +301,9 @@ def read_root():
         </style>
         <script type="module">
             import { injectSpeedInsights } from 'https://cdn.jsdelivr.net/npm/@vercel/speed-insights@2/dist/index.mjs';
+            import { inject } from 'https://cdn.jsdelivr.net/npm/@vercel/analytics@2/dist/index.mjs';
             injectSpeedInsights();
+            inject();
         </script>
     </head>
     <body>
